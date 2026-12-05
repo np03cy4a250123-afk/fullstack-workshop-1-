@@ -243,9 +243,15 @@ a {
     transition: transform 0.2s, box-shadow 0.2s;
 }
 
+<<<<<<< HEAD
 /*.course-card:hover {*/
     /*transform: translateY(-4px);*/
     /*box-shadow: 0 8px 20px rgba(31, 48, 72, 0.09);*/
+=======
+.course-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(31, 48, 72, 0.09);
+>>>>>>> 9ebc459c2fc4a6c4bc719fa646a3224aeffbd939
 }
 
 .course-card img {
